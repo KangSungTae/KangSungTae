@@ -37,7 +37,6 @@
 | [**fps3d**](https://github.com/KangSungTae/fps3d) | 브라우저에서 바로 도는 로우폴리 3D 웨이브 FPS (Three.js) | 빌드 결과를 파일 하나로 만들면 '써 보세요'까지의 거리가 0이 된다 |
 | [**snowman**](https://github.com/KangSungTae/snowman) | 같은 네트워크에서 브라우저로 즐기는 실시간 팀 눈싸움 | 실시간 게임은 결국 '누가 진실을 갖고 있느냐'의 문제다 |
 | [**bulletDiary**](https://github.com/KangSungTae/bulletDiary) | 한 사람을 위해 만든 기분·습관 다이어리 앱 (Expo) | 사용자가 한 명일 때 요구사항이 가장 선명하다 |
-| [**TeamFlowApp**](https://github.com/KangSungTae/TeamFlowApp) | 웹 서비스를 Flutter 앱으로 옮기는 실험 | 플랫폼을 옮기면 기능보다 흐름을 다시 설계하게 된다 |
 
 ---
 
