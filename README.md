@@ -1,70 +1,66 @@
 <div align="center">
 
-# 안녕하세요, 강성태입니다 👋
+# 강성태 · Builder
 
-### 물류 · 커머스 · 리테일 SI 11년차 | 개발자 출신 PM/PL
-
-코드를 아는 PM으로서, 멈춘 프로젝트를 다시 세우고 고객이 다시 찾는 시스템을 만듭니다.
+**궁금하면 만들어 보고, 만들면서 알게 된 걸 다시 만듭니다.**
+*I build things to find out.*
 
 </div>
 
+11년 동안 멈추면 매출도 멈추는 시스템을 만들어 왔습니다. 전국 물류센터의 재고, 편의점 계산대의 결제, 브랜드 쇼핑몰의 주문이 그런 시스템이었습니다.
+요즘은 퇴근 후에 그때 품었던 질문들을 작은 프로젝트로 실험합니다.
+**"AI 에이전트가 정말 팀처럼 일할 수 있을까?"**, **"재미도 측정할 수 있을까?"** 같은 것들입니다.
+
 ---
 
-## 🧭 About Me
+### 💭 제가 믿는 것
 
-- **11년차 IT PM/PL**: 기획·설계·개발·운영 전 과정 직접 수행
-- **도메인**: 물류(WMS·WCS·TMS) · 커머스(통합몰·MDM) · 리테일 결제(POS·VAN)
-- **강점**: 위기 프로젝트 복구, SAP ERP·자동화 장비 연동, M/M 견적·RFP 산정
-- **요즘 관심사**: LLM 멀티에이전트로 개발 프로세스 자동화
+- **시스템은 현장에서 완성된다.** 화면 설계보다 계산대 앞 점주 한 명의 불편이 더 정확한 요구사항이었습니다.
+- **실패한 프로젝트는 대개 기술보다 합의의 문제다.** 멈춘 프로젝트를 다시 세울 때 가장 먼저 고친 건 코드가 아니라 우선순위였습니다.
+- **자동화의 핵심은 '어디서 멈출지'를 설계하는 것이다.** 기계가 할 일과 사람이 정할 일을 나누는 순간 속도와 안전이 함께 옵니다.
+- **작게 만들고, 빨리 부딪힌다.** 문서로 한 달 고민할 것을 프로토타입으로 하루 만에 확인합니다.
 
-## 🏆 Highlights
+### 🔭 요즘 파고드는 것
 
-| 프로젝트 | 역할 | 성과 |
+- **멀티에이전트 개발**: 기획자, 설계자, 개발자, 테스터 역할의 AI가 사람의 승인 게이트를 거쳐 협업하는 구조
+- **시뮬레이션으로 하는 게임 디자인**: 감이 아닌 수천 판의 시뮬레이션으로 밸런스를 검증하기
+- **한 파일 배포**: 설치 없이 `index.html` 하나, `exe` 하나로 끝나는 결과물
+
+---
+
+### 🧪 만들면서 알게 된 것들
+
+| 프로젝트 | 무엇을 | 알게 된 것 |
 | :--- | :--- | :--- |
-| 대형 3PL 통합물류 시스템 | PM | 전국 80여 개 센터 WMS 오픈 정상화 · 버그율 70%↓ · 후속 2건 수주 |
-| 아웃도어 브랜드 통합몰 | 물류 PL | RFP 외 WMS 요건 무상 구축 · 비용 약 20% 절감 |
-| 편의점 차세대 점포 시스템 | 결제·MDM PL | 결제 장애 80%↓ · ITGC 감사 통과 |
+| [**claude-orchestrator**](https://github.com/KangSungTae/claude-orchestrator) | 기획안 하나로 기획 → 설계 → 개발 ⇄ 테스트를 돌리는 LangGraph + Claude 멀티에이전트 파이프라인 | 에이전트에게 자율을 줄수록 중요한 건 '사람이 개입할 지점'의 설계다 |
+| **Ghost Writer** *(개발 중)* | 문장을 조립해 위기를 넘기는 타이핑 퍼즐 + 덱빌딩 게임 (TypeScript, Electron) | 재미도 측정할 수 있다. 1만 판 시뮬레이션이 밸런스 회의를 대신했다 |
+| [**fps3d**](https://github.com/KangSungTae/fps3d) | 브라우저에서 바로 도는 로우폴리 3D 웨이브 FPS (Three.js) | 빌드 결과를 파일 하나로 만들면 '써 보세요'까지의 거리가 0이 된다 |
+| [**snowman**](https://github.com/KangSungTae/snowman) | 같은 네트워크에서 브라우저로 즐기는 실시간 팀 눈싸움 | 실시간 게임은 결국 '누가 진실을 갖고 있느냐'의 문제다 |
+| [**bulletDiary**](https://github.com/KangSungTae/bulletDiary) | 한 사람을 위해 만든 기분·습관 다이어리 앱 (Expo) | 사용자가 한 명일 때 요구사항이 가장 선명하다 |
+| [**TeamFlowApp**](https://github.com/KangSungTae/TeamFlowApp) | 웹 서비스를 Flutter 앱으로 옮기는 실험 | 플랫폼을 옮기면 기능보다 흐름을 다시 설계하게 된다 |
 
-## 🛠 Tech Stack
+---
 
-**Backend**
+### 🏗 현장에서 온 사람
+
+물류(WMS·WCS), 커머스, 리테일 결제(POS·VAN) 시스템을 직접 설계하고, 개발하고, 팀을 이끌어 왔습니다.
+오픈에 실패한 전국 규모 물류 시스템을 다시 세웠고, 그 신뢰가 다음 프로젝트로 이어졌습니다.
+그래서 제 사이드 프로젝트는 늘 **"실제로 쓰일 수 있는가"** 에서 출발합니다.
+
+### 🛠 손에 익은 도구
+
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL%20%2F%20RDBMS-4479A1?style=flat-square&logo=databricks&logoColor=white)
-
-**Frontend & Mobile**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**AI & Tools**
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Domain**
-`WMS` `WCS` `OMS` `TMS` `BMS` `MDM` `POS` `VAN` `SAP ERP I/F`
-
-## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KangSungTae&show_icons=true&count_private=true&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KangSungTae&layout=compact&hide_border=true" />
-
-</div>
-
-## 📜 Certifications
-
-정보처리기사 · DASP(데이터아키텍처 준전문가) · 리눅스마스터 2급
-
----
-
-<div align="center">
-
-![Visitors](https://komarev.com/ghpvc/?username=KangSungTae&style=flat-square&color=blue)
+<sub>만들다 막히면 다시 만듭니다. 대부분의 답은 두 번째 버전에 있었습니다.</sub>
 
 </div>
