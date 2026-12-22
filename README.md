@@ -1,53 +1,33 @@
 <div align="center">
 
-# 강성태 · Builder
+# 강성태
 
-**궁금하면 만들어 보고, 만들면서 알게 된 걸 다시 만듭니다.**
-*I build things to find out.*
+**11년차 PM · 개발자**
+물류 · 커머스 · 리테일 시스템 / AI 에이전트 개발
 
 </div>
 
-11년 동안 멈추면 매출도 멈추는 시스템을 만들어 왔습니다. 전국 물류센터의 재고, 편의점 계산대의 결제, 브랜드 쇼핑몰의 주문이 그런 시스템이었습니다.
-요즘은 퇴근 후에 그때 품었던 질문들을 작은 프로젝트로 실험합니다.
-**"AI 에이전트가 정말 팀처럼 일할 수 있을까?"**, **"재미도 측정할 수 있을까?"** 같은 것들입니다.
+물류(WMS·WCS), 커머스, 편의점 결제(POS·VAN) 시스템을 설계·개발하고 프로젝트를 관리해 왔습니다.
+지금은 AI 에이전트로 어디까지 개발을 자동화할 수 있는지 개인 프로젝트로 실험하고 있습니다.
 
----
+### 관심 분야
 
-### 💭 제가 믿는 것
+- 역할을 나눈 AI 에이전트의 협업 개발과 사람의 승인 시점
+- 시뮬레이션을 이용한 게임 밸런스 검증
+- 설치 없이 실행되는 작은 도구와 게임
 
-- **시스템은 현장에서 완성된다.** 화면 설계보다 계산대 앞 점주 한 명의 불편이 더 정확한 요구사항이었습니다.
-- **실패한 프로젝트는 대개 기술보다 합의의 문제다.** 멈춘 프로젝트를 다시 세울 때 가장 먼저 고친 건 코드가 아니라 우선순위였습니다.
-- **자동화의 핵심은 '어디서 멈출지'를 설계하는 것이다.** 기계가 할 일과 사람이 정할 일을 나누는 순간 속도와 안전이 함께 옵니다.
-- **작게 만들고, 빨리 부딪힌다.** 문서로 한 달 고민할 것을 프로토타입으로 하루 만에 확인합니다.
+### 프로젝트
 
-### 🔭 요즘 파고드는 것
-
-- **멀티에이전트 개발**: 기획자, 설계자, 개발자, 테스터 역할의 AI가 사람의 승인 게이트를 거쳐 협업하는 구조
-- **시뮬레이션으로 하는 게임 디자인**: 감이 아닌 수천 판의 시뮬레이션으로 밸런스를 검증하기
-- **한 파일 배포**: 설치 없이 `index.html` 하나, `exe` 하나로 끝나는 결과물
-
----
-
-### 🧪 만들면서 알게 된 것들
-
-| 프로젝트 | 무엇을 | 알게 된 것 |
+| 프로젝트 | 내용 | 만든 이유 |
 | :--- | :--- | :--- |
-| [**claude-orchestrator**](https://github.com/KangSungTae/claude-orchestrator) | 주제 하나만 정하면 AI 팀이 기획 → 설계 → 개발 ⇄ 테스트까지 도는 공통 개발 팩토리. 웹·앱·게임 어디에나 같은 구조 | 어디까지 맡기고 언제 사람이 끼어들지, 토큰은 어디서 새는지를 가장 오래 고민했다 |
-| **Ghost Writer** *(개발 중)* | 문장을 조립해 위기를 넘기는 타이핑 퍼즐 + 덱빌딩 게임 (TypeScript, Electron) | 숫자를 감으로 정하지 않고 1만 판 돌려 보고 정한다 |
-| [**fps3d**](https://github.com/KangSungTae/fps3d) <br/> [▶ 플레이](https://kangsungtae.github.io/fps3d/) | 게임 개발을 모르는 내가 AI 팀과 어디까지 만들 수 있나 해 본 실험. 브라우저 3D 웨이브 FPS (Three.js) | 엔진은 몰라도 됐다. "뭐가 어색한지" 말하는 게 내 일이었고, 무기 5종·적 4종·보스전까지 나왔다 |
-| [**snowman**](https://github.com/KangSungTae/snowman) <br/> [▶ 플레이](https://kangsungtae.github.io/snowman/) · [⬇ exe](https://github.com/KangSungTae/snowman/releases/latest) | 출장지에서 장비 연동 테스트를 기다리는 동료들과 하려고 1시간 안에 만든 실시간 팀 눈싸움 (LAN 멀티 · 봇 대전) | 쓸 사람이 옆에 있으니 뭘 뺄지가 바로 정해졌다. 가끔 커피 내기도 한다 |
-| [**bulletDiary**](https://github.com/KangSungTae/bulletDiary) | 한 사람을 위해 만든 기분·습관 다이어리 앱 (Expo) | 쓰는 사람이 한 명이라 물어보면 바로 답이 나왔다 |
-| [**monitoring**](https://github.com/KangSungTae/monitoring) | 보고 싶은 실적을 쿼리로 미리 정해 두면 주기적으로 조회해 창에 띄워 두는 상시 모니터링 도구 (Java Swing + JDBC) | 조회가 느린 게 아니라 매번 조회하러 가는 게 문제였다. 띄워 두니 "지금 들어왔어요?"에 바로 답한다 |
+| [**claude-orchestrator**](https://github.com/KangSungTae/claude-orchestrator) | 주제를 정하면 AI가 역할을 나눠 기획·설계·개발·테스트를 진행하는 파이프라인 (LangGraph, Claude Code) | 자동화 가능한 범위, 사람이 개입할 시점, 토큰 절감 방법을 확인하고 여러 분야에 재사용하기 위해 |
+| [**fps3d**](https://github.com/KangSungTae/fps3d) <br/> [▶ 플레이](https://kangsungtae.github.io/fps3d/) | 브라우저 3D 웨이브 FPS. 무기 5종, 적 4종, 스테이지 5개 (Three.js) | 게임 개발 경험 없이 AI로 어느 수준까지 구현할 수 있는지 확인하기 위해 |
+| [**snowman**](https://github.com/KangSungTae/snowman) <br/> [▶ 플레이](https://kangsungtae.github.io/snowman/) · [⬇ exe](https://github.com/KangSungTae/snowman/releases/latest) | 실시간 팀 눈싸움. LAN 멀티플레이와 봇 대전 (Node.js, WebSocket) | 출장지에서 설비 연동 테스트를 기다리는 동료들의 분위기 전환용. 1시간 이내에 기획·제작 |
+| [**monitoring**](https://github.com/KangSungTae/monitoring) | 지정한 쿼리를 주기적으로 실행해 결과를 표시하는 도구 (Java Swing, JDBC) | 실적 확인 때마다 DB를 조회하고 기다리는 시간을 없애고 바로 피드백하기 위해 |
+| [**bulletDiary**](https://github.com/KangSungTae/bulletDiary) | 할 일·습관·기분·사진을 기록하는 다이어리 앱 (Expo) | 한 사람의 사용 목적에 맞춘 앱을 만들기 위해 |
+| **Ghost Writer** *(개발 중)* | 타이핑 퍼즐과 덱빌딩을 결합한 게임 (TypeScript, Electron) | 시뮬레이션으로 밸런스를 검증하는 방식을 시도하기 위해 |
 
----
-
-### 🏗 현장에서 온 사람
-
-물류(WMS·WCS), 커머스, 리테일 결제(POS·VAN) 시스템을 직접 설계하고, 개발하고, 팀을 이끌어 왔습니다.
-오픈에 실패한 전국 규모 물류 시스템을 다시 세웠고, 그 신뢰가 다음 프로젝트로 이어졌습니다.
-그래서 제 사이드 프로젝트는 늘 **"실제로 쓰일 수 있는가"** 에서 출발합니다.
-
-### 🛠 손에 익은 도구
+### 기술
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -58,9 +38,3 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
-<div align="center">
-
-<sub>만들다 막히면 다시 만듭니다. 대부분의 답은 두 번째 버전에 있었습니다.</sub>
-
-</div>
