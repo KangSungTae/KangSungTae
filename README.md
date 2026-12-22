@@ -34,8 +34,8 @@
 | :--- | :--- | :--- |
 | [**claude-orchestrator**](https://github.com/KangSungTae/claude-orchestrator) | 기획안 하나로 기획 → 설계 → 개발 ⇄ 테스트를 돌리는 LangGraph + Claude 멀티에이전트 파이프라인 | 에이전트에게 자율을 줄수록 중요한 건 '사람이 개입할 지점'의 설계다 |
 | **Ghost Writer** *(개발 중)* | 문장을 조립해 위기를 넘기는 타이핑 퍼즐 + 덱빌딩 게임 (TypeScript, Electron) | 재미도 측정할 수 있다. 1만 판 시뮬레이션이 밸런스 회의를 대신했다 |
-| [**fps3d**](https://github.com/KangSungTae/fps3d) | 브라우저에서 바로 도는 로우폴리 3D 웨이브 FPS (Three.js) | 빌드 결과를 파일 하나로 만들면 '써 보세요'까지의 거리가 0이 된다 |
-| [**snowman**](https://github.com/KangSungTae/snowman) | 같은 네트워크에서 브라우저로 즐기는 실시간 팀 눈싸움 | 실시간 게임은 결국 '누가 진실을 갖고 있느냐'의 문제다 |
+| [**fps3d**](https://github.com/KangSungTae/fps3d) <br/> [▶ 플레이](https://kangsungtae.github.io/fps3d/) | 브라우저에서 바로 도는 로우폴리 3D 웨이브 FPS (Three.js) | 빌드 결과를 파일 하나로 만들면 '써 보세요'까지의 거리가 0이 된다 |
+| [**snowman**](https://github.com/KangSungTae/snowman) <br/> [⬇ 다운로드](https://github.com/KangSungTae/snowman/releases/latest) | 같은 네트워크에서 브라우저로 즐기는 실시간 팀 눈싸움 | 실시간 게임은 결국 '누가 진실을 갖고 있느냐'의 문제다 |
 | [**bulletDiary**](https://github.com/KangSungTae/bulletDiary) | 한 사람을 위해 만든 기분·습관 다이어리 앱 (Expo) | 사용자가 한 명일 때 요구사항이 가장 선명하다 |
 
 ---
