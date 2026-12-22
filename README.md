@@ -37,6 +37,7 @@
 | [**fps3d**](https://github.com/KangSungTae/fps3d) <br/> [▶ 플레이](https://kangsungtae.github.io/fps3d/) | 게임 개발을 모르는 내가 AI 팀과 어디까지 만들 수 있나 해 본 실험. 브라우저 3D 웨이브 FPS (Three.js) | 엔진은 몰라도 됐다. "뭐가 어색한지" 말하는 게 내 일이었고, 무기 5종·적 4종·보스전까지 나왔다 |
 | [**snowman**](https://github.com/KangSungTae/snowman) <br/> [▶ 플레이](https://kangsungtae.github.io/snowman/) · [⬇ exe](https://github.com/KangSungTae/snowman/releases/latest) | 출장지에서 장비 연동 테스트를 기다리는 동료들과 하려고 1시간 안에 만든 실시간 팀 눈싸움 (LAN 멀티 · 봇 대전) | 쓸 사람이 옆에 있으니 뭘 뺄지가 바로 정해졌다. 가끔 커피 내기도 한다 |
 | [**bulletDiary**](https://github.com/KangSungTae/bulletDiary) | 한 사람을 위해 만든 기분·습관 다이어리 앱 (Expo) | 쓰는 사람이 한 명이라 물어보면 바로 답이 나왔다 |
+| [**monitoring**](https://github.com/KangSungTae/monitoring) | 보고 싶은 실적을 쿼리로 미리 정해 두면 주기적으로 조회해 창에 띄워 두는 상시 모니터링 도구 (Java Swing + JDBC) | 조회가 느린 게 아니라 매번 조회하러 가는 게 문제였다. 띄워 두니 "지금 들어왔어요?"에 바로 답한다 |
 
 ---
 
