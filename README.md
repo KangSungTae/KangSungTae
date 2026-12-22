@@ -34,7 +34,7 @@
 | :--- | :--- | :--- |
 | [**claude-orchestrator**](https://github.com/KangSungTae/claude-orchestrator) | 주제 하나만 정하면 AI 팀이 기획 → 설계 → 개발 ⇄ 테스트까지 도는 공통 개발 팩토리. 웹·앱·게임 어디에나 같은 구조 | 어디까지 맡기고 언제 사람이 끼어들지, 토큰은 어디서 새는지를 가장 오래 고민했다 |
 | **Ghost Writer** *(개발 중)* | 문장을 조립해 위기를 넘기는 타이핑 퍼즐 + 덱빌딩 게임 (TypeScript, Electron) | 숫자를 감으로 정하지 않고 1만 판 돌려 보고 정한다 |
-| [**fps3d**](https://github.com/KangSungTae/fps3d) <br/> [▶ 플레이](https://kangsungtae.github.io/fps3d/) | 브라우저에서 바로 도는 로우폴리 3D 웨이브 FPS (Three.js) | 설치 설명 쓰기 싫어서 파일 하나로 뽑았다. 링크만 보내면 된다 |
+| [**fps3d**](https://github.com/KangSungTae/fps3d) <br/> [▶ 플레이](https://kangsungtae.github.io/fps3d/) | 게임 개발을 모르는 내가 AI 팀과 어디까지 만들 수 있나 해 본 실험. 브라우저 3D 웨이브 FPS (Three.js) | 엔진은 몰라도 됐다. "뭐가 어색한지" 말하는 게 내 일이었고, 무기 5종·적 4종·보스전까지 나왔다 |
 | [**snowman**](https://github.com/KangSungTae/snowman) <br/> [▶ 플레이](https://kangsungtae.github.io/snowman/) · [⬇ exe](https://github.com/KangSungTae/snowman/releases/latest) | 브라우저 실시간 팀 눈싸움 (봇 대전 · LAN 멀티) | 판정을 서버 한 곳에 몰았더니, 나중에 그 코드 그대로 봇 대전이 됐다 |
 | [**bulletDiary**](https://github.com/KangSungTae/bulletDiary) | 한 사람을 위해 만든 기분·습관 다이어리 앱 (Expo) | 쓰는 사람이 한 명이라 물어보면 바로 답이 나왔다 |
 
